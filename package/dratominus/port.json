@@ -1,0 +1,43 @@
+{
+    "version": 4,
+    "name": "dratominus-v2.2.zip",
+    "items": [
+        "DrAtominus.sh",
+        "dratominus"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "Dr. Atominus",
+        "porter": [
+            "Smok"
+        ],
+        "desc": "Metroidvania corto de Pikku-a (2020): 4 zonas, 5 jefes, 3 finales. v2.2 BYOF box64: necesitas tu copia de Steam, depot Linux 1294752, en ports/dratominus/gamedata/. Espanol latino del juego, mando completo. Probado en RG40XX H/Knulli.",
+        "inst": "Baja el depot Linux (download_depot 1294750 1294752) y copia TODO su contenido suelto en ports/dratominus/gamedata/ (runner + .unx). Requiere runtime WestonPack (se descarga solo con red).",
+        "inst_md": null,
+        "genres": [
+            "action",
+            "adventure",
+            "platformer"
+        ],
+        "image": {
+            "covers": [
+                "cover.png"
+            ],
+            "screenshot": "screenshot.png",
+            "thumbnail": null,
+            "video": null
+        },
+        "rtr": false,
+        "exp": false,
+        "runtime": [
+            "weston_pkg_0.2.squashfs"
+        ],
+        "reqs": [
+            "armhf"
+        ],
+        "arch": [
+            "aarch64",
+            "armhf"
+        ]
+    }
+}

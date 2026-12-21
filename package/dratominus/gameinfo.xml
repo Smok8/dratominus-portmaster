@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./DrAtominus.sh</path>
+    <name>Dr. Atominus</name>
+    <desc>Metroidvania corto de Pikku-a (2020): plataformas y exploración sci-fi, 4 zonas, 5 jefes y 3 finales. v2.2 BYOF box86/box64, necesitas tu copia de Steam (depot Linux 1294752) en ports/dratominus/gamedata/. Español latino del juego, mando completo. Probado en RG40XX H/Knulli.</desc>
+    <releasedate>20200722T000000</releasedate>
+    <developer>Pikku-a</developer>
+    <publisher>Pikku-a</publisher>
+    <genre>Platformer</genre>
+    <players>1</players>
+    <image>./dratominus/cover.png</image>
+  </game>
+</gameList>

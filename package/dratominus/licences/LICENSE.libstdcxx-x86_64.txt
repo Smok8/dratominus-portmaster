@@ -1,0 +1,4 @@
+libstdc++6 y libgcc-s1 amd64 10.2.1-6 (Debian bullseye, GCC 10)
+Licencia: GPL-3.0 con excepcion de runtime de GCC.
+Sin modificar: box64 debe ejecutar el runtime C++ x86_64 real; el nativo
+aarch64 envuelto no expone _ZNSsC1EPKcRKSaIcE@GLIBCXX_3.4 (ABI antiguo).

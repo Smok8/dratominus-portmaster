@@ -10,7 +10,7 @@
   copia del usuario con box64 + WestonPack (ruta box86 +
   WestonPack32 incluida por si el runner fuera i386)
 - **Zip:** `dratominus-v2.2.zip`, 8.704.980 bytes,
-  SHA-256 `266d6f70d9ac334bde4f6d1f2dbe7d910c42f0e442bc5759a0d24f7b5d15de7b`
+  SHA-256 `ce18cb31c52fee9163802049ed60774184df3708768b275bd63354f3806629c5`
 - **Pendiente:** documentación completa del pack del autor (quedó
   pendiente de reenvío por el bot); al llegar sustituirá a la
   reconstrucción de COMO-SE-HIZO.md/BUILD.md

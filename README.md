@@ -59,4 +59,4 @@ Respaldo por teclado vía gptokeyb (`package/dratominus/dratominus.gptk`): A/B/X
 
 Juego comercial de Pikku-a: sin datos del juego en el zip ni en este repo, BYOF con tu copia de Steam. box86/box64 y OpenAL con sus licencias en `package/dratominus/licences/`. Port no oficial, sin afiliación con Pikku-a.
 
-SHA-256 de `dratominus-v2.2.zip`: `266d6f70d9ac334bde4f6d1f2dbe7d910c42f0e442bc5759a0d24f7b5d15de7b`
+SHA-256 de `dratominus-v2.2.zip`: `ce18cb31c52fee9163802049ed60774184df3708768b275bd63354f3806629c5`

@@ -1,5 +1,5 @@
 # 🚀 Release v2.2
 
-Release sin adjuntos: el autor sube `dratominus-v2.2.zip`
-(SHA-256 `266d6f70d9ac334bde4f6d1f2dbe7d910c42f0e442bc5759a0d24f7b5d15de7b`).
+Asset `dratominus-v2.2.zip` subido a la release (copia saneada con porter Smok)
+(SHA-256 `ce18cb31c52fee9163802049ed60774184df3708768b275bd63354f3806629c5`).
 Descripción lista en `publish-oracle.py`.

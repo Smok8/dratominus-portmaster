@@ -25,4 +25,4 @@ suben: van solo dentro del zip de la release.
 ## Hashes
 
 - `dratominus-v2.2.zip` (8.704.980 bytes)
-  SHA-256: `266d6f70d9ac334bde4f6d1f2dbe7d910c42f0e442bc5759a0d24f7b5d15de7b`
+  SHA-256: `ce18cb31c52fee9163802049ed60774184df3708768b275bd63354f3806629c5`
